@@ -17,8 +17,8 @@ sntpc-net-embassy = { version = "0.11.0", default-features = false }
 sntpc-time-embassy = { version = "0.6.0" }
 
 [features]
-ipv4 = []
-ipv6 = []
+ipv4 = ["sntpc-net-embassy/ipv4"]
+ipv6 = ["sntpc-net-embassy/ipv6"]
 defmt = ["sntpc-net-embassy/defmt", "sntpc/defmt"]
 log = ["sntpc-net-embassy/log", "sntpc/log"]
 
